@@ -22,3 +22,6 @@ Notes on deploying the application.
 
 
 See ./server/API_DOCS.md for API details.
+
+## How to Run
+1. Run  in server and client.
